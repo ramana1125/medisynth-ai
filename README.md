@@ -309,8 +309,8 @@ Solution: Ensure PDF is text-based, not scanned images
 
 ### Getting Help
 
-- 📧 **Email**: ujwalakusma26@gmail.com
-- 💬 **Issues**: [GitHub Issues](https://github.com/U0426jwala/AI-Agents-for-Medical-Report-Analysis.git)
+- 📧 **Email**: raman.dyavanapelli@gmail.com
+
 
 ## 🙏 Acknowledgments
 
